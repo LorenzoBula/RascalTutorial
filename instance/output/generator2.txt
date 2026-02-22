@@ -1,0 +1,27 @@
+Info of the planning DepartmentABC
+All Persons:
+        Bob
+        Alice
+        Dave
+        Carol
+        Fred
+        Bob
+        Alice
+All actions of tasks:
+======
+        Unknown action! 3  &
+        Unknown action! 4 with duration: 90 m &
+        Unknown action! 2 with duration: 9 w &
+        Unknown action! 7 with duration: 3 d &
+        Unknown action! 8 with duration: 1 h &
+        Unknown action! 2  &
+        Unknown action! 5 
+=====
+Other way of listing all tasks:
+        Unknown action! 3 ,
+        Unknown action! 4 ,
+        Unknown action! 2 ,
+        Unknown action! 7 ,
+        Unknown action! 8 ,
+        Unknown action! 2 ,
+        Unknown action! 5

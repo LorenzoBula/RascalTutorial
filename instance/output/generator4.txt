@@ -1,0 +1,10 @@
+=== GENERADOR 4 (SINTAXIS CONCRETA) ===
+Resultado del análisis:
+--------------------------------------
+Prioridad detectada: 5 | Acción: Report Strategy
+Prioridad detectada: 2 | Acción: Pay 5000 euro
+Prioridad detectada: 8 | Acción: Lunch Canteen
+Prioridad detectada: 4 | Acción: Meeting "Demo"
+Prioridad detectada: 7 | Acción: Meeting "Training"
+Prioridad detectada: 2 | Acción: Report Overview
+Prioridad detectada: 3 | Acción: Pay 3500 euro
